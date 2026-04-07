@@ -1,0 +1,57 @@
+Apresentação :
+
+
+Monetização dos Aplicativos :
+
+
+
+O Life360 utiliza um modelo de monetização conhecido como freemium. Nesse modelo, o aplicativo oferece uma versão básica gratuita, que já entrega valor ao usuário, permitindo acesso a funcionalidades essenciais, como localização em tempo real.
+
+No entanto, recursos mais avançados como histórico detalhado de localização, alertas personalizados e serviços adicionais de segurança são disponibilizados por meio de uma assinatura premium.
+
+Esse modelo é estratégico porque permite atrair um grande número de usuários inicialmente, reduzindo barreiras de entrada, ao mesmo tempo em que cria oportunidades de receita através da conversão desses usuários para planos pagos.
+
+Para a nossa aplicação, essa abordagem é ideal, pois conseguimos oferecer um serviço útil e acessível desde o início, ao mesmo tempo em que agregamos valor com funcionalidades extras que justificam a monetização. Assim, equilibramos crescimento de usuários com sustentabilidade financeira do projeto.
+
+Concorrencia :
+
+O Life360 é o principal destaque do mercado, contando com mais de 60 milhões de usuários ativos no mundo, o que reforça sua liderança no segmento de segurança e localização.
+
+Entre os demais concorrentes, temos o bSafe, focado em segurança pessoal e envio de alertas de emergência.
+
+O Arcanjo Proteção Veicular, voltado à proteção e rastreamento de veículos.
+
+O Citizen, que é um aplicativo norte americano informa crimes e ocorrências em tempo real.
+
+O Nextdoor, que conecta vizinhos para comunicação local.
+
+E o Waze, que utiliza colaboração dos usuários para alertas de trânsito e incidentes.
+
+
+Situação do Mercado :
+
+Quando a gente analisa o cenário, dois pontos chamam atenção. Primeiro, o investimento público em segurança no Brasil, que movimenta bilhões de reais, mostrando que a segurança é uma prioridade constante.
+
+Ao mesmo tempo, vemos um crescimento contínuo no número de usuários de internet móvel no país, com cada vez mais pessoas utilizando smartphones e dispositivos conectados no dia a dia.
+
+Essa combinação cria um cenário muito favorável: de um lado, existe uma demanda crescente por segurança, e do outro, uma base tecnológica cada vez maior que permite o uso de aplicações digitais.
+
+Ou seja, soluções como a nossa se encaixam exatamente nesse ponto de interseção, utilizando a tecnologia móvel para complementar e ampliar o acesso à segurança no cotidiano das pessoas
+
+
+
+Publicação da Aplicação :
+
+	Sobre a publicação da aplicação, nós optamos por desenvolver um app mobile nativo, principalmente por questões de desempenho, segurança e acesso a recursos do dispositivo, como GPS e notificações em tempo real. Isso é essencial para uma aplicação focada em segurança, onde rapidez e precisão fazem diferença.
+
+Além disso, o desenvolvimento nativo permite uma melhor integração com o sistema operacional, tanto no Android quanto no iOS, garantindo uma experiência mais estável e confiável para o usuário.
+
+Paralelamente, também planejamos uma versão web simplificada, voltada principalmente para acesso rápido e consulta de informações básicas. Essa versão não terá todas as funcionalidades do app, mas funcionará como um complemento acessível de qualquer navegador.
+
+Em relação à distribuição, o aplicativo será disponibilizado nas principais lojas digitais, como a Google Play Store e a App Store, que são os principais canais de acesso dos usuários. Isso facilita a instalação, atualização e alcance da aplicação, permitindo que ela chegue a um público maior de forma prática e segura.
+
+
+
+
+
+
